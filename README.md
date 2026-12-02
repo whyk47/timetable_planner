@@ -12,7 +12,7 @@ shows the best timetables in a small Tkinter window (or as text).
 
 ### Planned timetables
 
-The best result for the sample courses (SC2001, AB1201, AD1102), then the runner-up, in the Tkinter window.
+The best result for the sample courses (SC2001, AB1201, AD1102), then the runner-up, in the Tkinter window. Each course has one colour. Arrow keys move between ranks.
 
 ![Rank 1 timetable: five free days, four-day streak](docs/images/timetable-rank1.png)
 
