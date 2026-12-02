@@ -10,6 +10,14 @@ Picking class indexes in NTU STARS means checking many combinations by hand. Thi
 planner and course pages that you saved, searches the index combinations, drops every clash, and
 shows the best timetables in a small Tkinter window (or as text).
 
+### Planned timetables
+
+The best result for the sample courses (SC2001, AB1201, AD1102), then the runner-up, in the Tkinter window.
+
+![Rank 1 timetable: five free days, four-day streak](docs/images/timetable-rank1.png)
+
+![Rank 2 timetable: four free days](docs/images/timetable-rank2.png)
+
 ## How it works
 
 ```mermaid
